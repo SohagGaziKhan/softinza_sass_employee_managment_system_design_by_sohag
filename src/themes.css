@@ -1,0 +1,80 @@
+:root, :root[data-theme="ember"] {
+  --brand-50: 255 247 237;
+  --brand-100: 255 237 213;
+  --brand-200: 254 215 170;
+  --brand-300: 253 186 116;
+  --brand-400: 251 146 60;
+  --brand-500: 249 115 22;
+  --brand-600: 234 88 12;
+  --brand-700: 194 65 12;
+  --brand-800: 154 52 18;
+  --brand-900: 124 45 18;
+  --page: 241 245 249;
+  --font-display: "Playfair Display";
+  --radius-card: 1.25rem;
+  --shadow-soft: 0 4px 24px -6px rgb(15 23 42 / .12);
+}
+:root[data-theme="ocean"] {
+  --brand-50: 240 249 255;
+  --brand-100: 224 242 254;
+  --brand-200: 186 230 253;
+  --brand-300: 125 211 252;
+  --brand-400: 56 189 248;
+  --brand-500: 14 165 233;
+  --brand-600: 2 132 199;
+  --brand-700: 3 105 161;
+  --brand-800: 7 89 133;
+  --brand-900: 12 74 110;
+  --page: 237 246 255;
+  --font-display: Poppins;
+  --radius-card: 0.75rem;
+  --shadow-soft: 0 6px 20px -8px rgb(2 132 199 / .25);
+}
+:root[data-theme="forest"] {
+  --brand-50: 236 253 245;
+  --brand-100: 209 250 229;
+  --brand-200: 167 243 208;
+  --brand-300: 110 231 183;
+  --brand-400: 52 211 153;
+  --brand-500: 16 185 129;
+  --brand-600: 5 150 105;
+  --brand-700: 4 120 87;
+  --brand-800: 6 95 70;
+  --brand-900: 6 78 59;
+  --page: 240 247 242;
+  --font-display: Merriweather;
+  --radius-card: 1rem;
+  --shadow-soft: 0 4px 18px -6px rgb(5 150 105 / .22);
+}
+:root[data-theme="royal"] {
+  --brand-50: 245 243 255;
+  --brand-100: 237 233 254;
+  --brand-200: 221 214 254;
+  --brand-300: 196 181 253;
+  --brand-400: 167 139 250;
+  --brand-500: 139 92 246;
+  --brand-600: 124 58 237;
+  --brand-700: 109 40 217;
+  --brand-800: 91 33 182;
+  --brand-900: 76 29 149;
+  --page: 246 243 255;
+  --font-display: "DM Serif Display";
+  --radius-card: 1.5rem;
+  --shadow-soft: 0 8px 28px -8px rgb(109 40 217 / .28);
+}
+:root[data-theme="graphite"] {
+  --brand-50: 248 250 252;
+  --brand-100: 241 245 249;
+  --brand-200: 226 232 240;
+  --brand-300: 203 213 225;
+  --brand-400: 148 163 184;
+  --brand-500: 100 116 139;
+  --brand-600: 71 85 105;
+  --brand-700: 51 65 85;
+  --brand-800: 30 41 59;
+  --brand-900: 15 23 42;
+  --page: 244 244 245;
+  --font-display: Inter;
+  --radius-card: 0.5rem;
+  --shadow-soft: 0 1px 3px 0 rgb(0 0 0 / .12);
+}
